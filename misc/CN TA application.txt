@@ -1,0 +1,32 @@
+they wanna know availability for:
+- labs on wednesdays 13:30-17:30 (probs)
+- grading exam in 4.10 and 5.1
+- grading resit in 5.3 and 5.4
+- is there anything you think we should change in CN
+
+- nothing mandatory on wedsday, even if resitting subjects
+- during 4.10 SP presentations
+- available during 5.1
+- available during 5.3 (not weekend)
+- available thurs-friday (also weekend)
+- (gone sat 17-7 till 21-7)
+- i think the trend of increasingly more theoretical questions is a very good trend that should be continued and creates downright enjoyable exams
+- maybe skip physical layer lectures
+- consolidate error correction & correcetion into a specific layer instead of having it as a general concept
+- briefly talk about the skipped layers and what they do or don't do (session and presentation)
+- maybe say on which layer crypto is done, ofcoures TLS is on the transport layer
+- perhaps talk about how layers can be skipped
+- talk about what layers are taken care of by which component (hardware, OS, application)
+- how does for example https tell the os? hardware? to use TLS if that's not on it's layer?
+- maybe get rid of / remove from exam deprecated protocols
+
+I will be available for labs on wednesday.
+As a second years student during week 4.10 I will be having SP presentations as such I should have approx 4 days available during this week.
+During week 5.1 and 5.3 I am fully available.
+During week 5.4 I will be gone from 17-7 until 21-7 and as such will only be available 2 days.
+I think the trend of asking highly theoretical questions and steering clear of calculation questions is a very positive one.
+As such, removing the forbidden zone from the curriculumm could in theory be considered. 
+A much better suggestion in my opinion would be to (briefly) talk about what the session and presention layers do.
+Along with this, perhaps a bit more light could be shone on how each protocol is chosen and which layers are executed by hardware and which by the os.
+For example, how does the OS (?) know to use TLS when using HTTPS since the OS should not be aware of this.
+If the presentation layer is responsible for encryption, what mechanism determines to disable this layer outright when using HTTPS?

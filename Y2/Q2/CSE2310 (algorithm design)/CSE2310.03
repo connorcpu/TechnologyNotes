@@ -1,0 +1,46 @@
+- wee need to be able to do "greedy stays ahead" (invarient)
+- we neeed to be able to do "exchange argument" (proof by contradiction)
+- today: minimum spanning trees
+- today: clustering
+- exam tips:
+   - more in week 9
+   - arrays are 1-indexed (ugh)
+   - DO NOT IMPLEMENT SORTING (use Arrays.sort)
+   - recomended to do some practisching
+   - spectests are deff not indicative
+      - spectests are randomly generated with 1 spectest
+   - partial points even if you don't compile
+- if i have a partial minimum spanning tree, then the smallest edge with 1 endpoint in the partial tree, it must be connected
+- adding any single edge to a minimum spanning tree MUST create a cycle (duh)
+- prim-jarnik is a greedy solution to the minimum spanning tree problem. which is really handy
+   - it's like dijkstra except you explore all nodes, since it finds the shortest path to all nodes it's stopping condition is different
+   - and you can simplify a bit along the way
+   - prim-jarnik is expected knowledge on the exam
+
+CF 1
+FK 1
+BC 2
+FH 2
+HI 1
+IJ 1
+DJ 3
+AD 4
+2+2+2+2+3+4  = 3*4 + 3 = 15
+- intermezzo: experimental evaluation
+   - worst-case is easy
+   - best-case is quite hard
+   - average case is superhard
+   - instead of grabbing the best alogrithm. based on the problem size just pick the best for this case.
+   - to filter java BS by using a function to time it, warm up the VM account for garbage collection bla bla
+- cycle property: for any cycle in any graph, the largest edge of the cycle is not part of the MST
+- new datastructure: union find / disjoint set
+   - 2 ops: union and find
+   - idea: keep track of several disjoint sets
+   - also an op to intialize
+   - to start: every element "represents" itself
+   - to uniion: pick 1 of the elements, and make the other it's representative
+   - when you union further, actually union to it's representative
+   - little trick: path compression -> recursivly find out a elements representative,  then on the backstroke, update every element along the path to the end destination
+   - to find: recursivly find the representative 
+   - to union: find both representatives, if they are equal, already merged
+      - then pick set the rep of the one with the smallest rank to the other, thus merging. on the next path compression evrything will be good
