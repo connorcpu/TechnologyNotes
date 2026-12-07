@@ -20,13 +20,15 @@ they wanna know availability for:
 - how does for example https tell the os? hardware? to use TLS if that's not on it's layer?
 - maybe get rid of / remove from exam deprecated protocols
 
-I will be available for labs on wednesday.
-As a second years student during week 4.10 I will be having SP presentations as such I should have approx 4 days available during this week.
+I will be available for labs on Wednesdays.
+As a second years student during week 4.10 I will be having SP presentations as such I should have approximately 4 days available during this week.
 During week 5.1 and 5.3 I am fully available.
 During week 5.4 I will be gone from 17-7 until 21-7 and as such will only be available 2 days.
-I think the trend of asking highly theoretical questions and steering clear of calculation questions is a very positive one.
-As such, removing the forbidden zone from the curriculumm could in theory be considered. 
-A much better suggestion in my opinion would be to (briefly) talk about what the session and presention layers do.
+I think the trend of asking highly theoretical questions and steering clear of calculation questions is a very positive one. 
+For a more concrete suggestion, my opinion would be to (briefly) talk about what the session and presentation layers do.
 Along with this, perhaps a bit more light could be shone on how each protocol is chosen and which layers are executed by hardware and which by the os.
-For example, how does the OS (?) know to use TLS when using HTTPS since the OS should not be aware of this.
-If the presentation layer is responsible for encryption, what mechanism determines to disable this layer outright when using HTTPS?
+Additionally, we could discuss the implementation of the network stack.
+Mainly, I think including what layers are the hardware's responsibility and which layers are the OS's responsibility would add a lot.
+Lastly, it could be discussed how each protocol is chosen, for example how does the OS know to use TLS on the transport layer if HTTPS is being used on the application layer? 
+I hope you to have satisfactorily explained my suggestions and look forward to hearing from you.
+
